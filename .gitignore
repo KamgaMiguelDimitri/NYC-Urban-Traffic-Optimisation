@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+spark/
+env/
+ENV/
+.venv
+*.pyc
+*.sqlite
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# Spark (très important !)
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+checkpoints/
+
+# Kafka
+kafka-logs/
+*.log
+
+# Données (trop volumineuses pour Git)
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+*.parquet
+*.csv
+*.graphml
+
+# Sorties
+output/
+cache/
+*.png
+*.jpg
+*.html
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement
+.env
+*.pem
+
+# Tests
+.coverage
+htmlcov/
